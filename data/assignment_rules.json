@@ -1,0 +1,7 @@
+[
+  { "name": "Network outages", "order": 100, "conditions": { "category": "network", "keywords": ["vpn", "wifi", "switch"] }, "assignment_group": "Network Operations" },
+  { "name": "Database incidents", "order": 200, "conditions": { "category": "database" }, "assignment_group": "Database Operations" },
+  { "name": "Password and access", "order": 300, "conditions": { "category": "inquiry", "subcategory": "access" }, "assignment_group": "Identity & Access" },
+  { "name": "Atlanta desk-side", "order": 400, "conditions": { "category": "hardware", "location": "ATL-01" }, "assignment_group": "Desk-side Support - Atlanta" },
+  { "name": "Retired rule", "order": 500, "active": false, "conditions": { "category": "software" }, "assignment_group": "Legacy Apps" }
+]
