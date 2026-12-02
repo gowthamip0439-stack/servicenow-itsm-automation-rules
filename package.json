@@ -1,0 +1,13 @@
+{
+  "name": "servicenow-itsm-automation-rules",
+  "version": "1.0.0",
+  "description": "Tested ITSM automation logic for ServiceNow: priority matrix, data-driven assignment, change risk and approval path, and business-hours SLA calculation.",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["servicenow", "itsm", "incident", "change-management", "sla", "business-rules", "atf"],
+  "author": "Gowthami Petakamsetti",
+  "license": "MIT"
+}
